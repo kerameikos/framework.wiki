@@ -11,10 +11,10 @@ There are three Github repositories that must be cloned on the the server in ord
 1. Make the absolute path writable by Tomcat (includes lines to make /etc/fuseki writeable by Tomcat for the SPARQL endpoint):
   * `vi /etc/systemd/system/tomcat10.service.d/override.conf`
   
-    ```\[Service\]
+    [Service]
     ReadWritePaths=/usr/local/projects/kerameikos-data/
     ReadWritePaths=/etc/fuseki/
-    StandardOutput=file:/var/log/tomcat10/catalina.out```
+    StandardOutput=file:/var/log/tomcat10/catalina.out
 
 After following these instructions (and the steps that follow for deploying Fuseki, Solr, and establishing Tomcat authentication), the home page of the public user interface will be available at http://servername:8080/orbeon/kerameikos/ and the admin panel will be available at http://servername:8080/orbeon/kerameikos/admin/
     
