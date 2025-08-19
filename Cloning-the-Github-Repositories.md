@@ -11,7 +11,8 @@ There are three Github repositories that must be cloned on the the server in ord
 1. Make the absolute path writable by Tomcat (includes lines to make /etc/fuseki writeable by Tomcat for the SPARQL endpoint):
   * `vi /etc/systemd/system/tomcat10.service.d/override.conf`
   
-   ``` [Service]
+``` 
+    [Service]
     ReadWritePaths=/usr/local/projects/kerameikos-data/
     ReadWritePaths=/etc/fuseki/
     StandardOutput=file:/var/log/tomcat10/catalina.out
