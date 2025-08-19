@@ -8,6 +8,15 @@ There are three Github repositories that must be cloned on the the server in ord
 1. Deploy the Github ontology repository: `git clone git@github.com:kerameikos/ontology.git`
 1. Create symlinks to the Kerameikos data and ontology in the Orbeon resources folder: `sudo ln -s /usr/local/projects/kerameikos-data /var/lib/tomcat10/webapps/orbeon/WEB-INF/resources` and `sudo ln -s /usr/local/projects/kerameikos-ontology /var/lib/tomcat10/webapps/orbeon/WEB-INF/ontology`
 1. Edit /usr/local/projects/kerameikos/config.xml and ensure that the `data_path` and `ontology_path` elements correspond to the file paths where you cloned the above two repositories. **Note:** This config.xml file also contains URLs for Solr and Fuseki.
+1. Make the absolute path writable by Tomcat (includes lines to make /etc/fuseki writeable by Tomcat for the SPARQL endpoint):
+  * `vi /etc/systemd/system/tomcat10.service.d/override.conf`
+  
+    [Service]
+
+    # Allow access to the Fuseki area
+    ReadWritePaths=/usr/local/projects/kerameikos-data/
+    ReadWritePaths=/etc/fuseki/
+    StandardOutput=file:/var/log/tomcat10/catalina.out
 
 After following these instructions (and the steps that follow for deploying Fuseki, Solr, and establishing Tomcat authentication), the home page of the public user interface will be available at http://servername:8080/orbeon/kerameikos/ and the admin panel will be available at http://servername:8080/orbeon/kerameikos/admin/
     
