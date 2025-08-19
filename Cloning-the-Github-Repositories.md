@@ -16,5 +16,6 @@ There are three Github repositories that must be cloned on the the server in ord
     ReadWritePaths=/etc/fuseki/
     StandardOutput=file:/var/log/tomcat10/catalina.out```
 
+
 After following these instructions (and the steps that follow for deploying Fuseki, Solr, and establishing Tomcat authentication), the home page of the public user interface will be available at http://servername:8080/orbeon/kerameikos/ and the admin panel will be available at http://servername:8080/orbeon/kerameikos/admin/
     
