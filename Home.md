@@ -10,4 +10,4 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Deploying Fuseki](https://github.com/kerameikos/framework/wiki/Deploying-Fuseki)
 1. [Tomcat Authentication](https://github.com/kerameikos/framework/wiki/Tomcat-Authentication)
 1. [Installing Apache2 and Enabling mod_proxy](https://github.com/kerameikos/framework/wiki/Apache-Proxypass)
-1. [Installing Python's RDFLib and JSON-LD plugin for other LOD serializations](https://github.com/kerameikos/framework/wiki/Installing-RDFLib-and-JSON-LD-plugin)
+1. [Installing Python's RDFLib for TTL and JSON-LD serializations](https://github.com/kerameikos/framework/wiki/Installing-RDFLib-for-TTL-JSON-serializations)
