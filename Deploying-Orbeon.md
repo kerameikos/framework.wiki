@@ -1,6 +1,6 @@
 [Orbeon](http://www.orbeon.com) is a the XForms processor that handles all of the back end editing and publication. Additionally, with the XML Pipeline Language (XPL), it handles the public user interface, interacting with Apache Solr and the Kerameikos SPARQL endpoint and APIs to bind a variety web services together into a cohesive framework.
 
-There exists some issue in the latest Orbeon Community Edition (2024.1) not delivering xml serializations through XPL pipelines with a `.xml` extension, Numishare should use [2023.1 CE](https://github.com/orbeon/orbeon-forms/releases/download/tag-release-2023.1-ce/orbeon-2023.1.202312312000-CE.zip).
+There exists some issue in the latest Orbeon Community Edition (2024.1) not delivering xml serializations through XPL pipelines with a `.xml` extension, Kerameikos should use [2023.1 CE](https://github.com/orbeon/orbeon-forms/releases/download/tag-release-2023.1-ce/orbeon-2023.1.202312312000-CE.zip).
 
 Download and unzip Orbeon CE 2023.1. Within the root folder in this zip file, you'll find orbeon.war. Extract orbeon.war and place in the Tomcat webapps folder.
 
